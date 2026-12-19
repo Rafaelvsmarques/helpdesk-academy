@@ -43,7 +43,7 @@ class Session:
         if not isinstance(choice, str) or choice not in {"A", "B", "C"}:
             raise TrainingError("Choose A, B or C")
         opt = step.options[ord(choice) - ord("A")]
-        # Hints reward learning: no more than 1 point penalty per decision.
+        # As dicas incentivam a aprendizagem; a penalidade não ultrapassa um ponto por decisão.
         earned = max(0, opt.points - min(self.hints_used, 1))
         result = {"step": len(self.answers) + 1, "choice": choice, "base_points": opt.points,
                   "hints_used": self.hints_used, "earned_points": earned}
