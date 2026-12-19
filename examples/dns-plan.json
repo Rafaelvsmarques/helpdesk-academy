@@ -1,0 +1,8 @@
+{
+  "case_id": "dns",
+  "decisions": [
+    {"choice": "A", "hints": 0},
+    {"choice": "B", "hints": 1},
+    {"choice": "C", "hints": 0}
+  ]
+}
